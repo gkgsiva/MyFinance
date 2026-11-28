@@ -38,6 +38,8 @@ Data is kept on this phone only, so use **More › Backup and restore** now and 
 
 ## Host it on Heroku
 
+Step-by-step checklist with sign-in and checks: [DEPLOY.md](DEPLOY.md).
+
 The repository's top folder has what Heroku needs: `package.json` (builds `web/` with `npm run heroku-postbuild`), a
 `Procfile` (runs `web/server.mjs`, a small static server with no packages) and `.slugignore` (leaves the Android code
 out). The app is served at the root of the address (`/`).
